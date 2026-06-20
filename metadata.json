@@ -1,0 +1,6 @@
+{
+  "name": "Savannah Elite",
+  "description": "An elegant, interactive private safari expedition landing page and custom itinerary planner for Savannah Elite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
